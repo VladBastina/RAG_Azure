@@ -1,0 +1,107 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+*.egg-info/
+dist/
+build/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Build outputs
+dist/
+build/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data
+data/
+*.pdf
+*.docx
+*.doc
+*.txt
+*.xlsx
+*.xls
+*.pptx
+*.csv
+*.json
+*.xml
+!data/.gitkeep
+!README.md
+!CLAUDE.md
+!**/README.md
+
+# Python testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# FAISS indexes and storage
+*.index
+*.chunks
+.storage/
+*.pkl
+*.pickle
+
+# Temporary files
+*.tmp
+*.temp
+
+# AzureRAG specific
+# Uploaded documents
+backend/data/
+backend/uploads/
+*.pdf
+*.docx
+*.txt
+*.md
+!README.md
+!CLAUDE.md
+!**/README.md
+!**/*.md.example
+
+# HuggingFace models (cache and downloads)
+models/
+.cache/
+hub/
+
+# Azure specific
+.azure/
+
+# Claude Code specific
+.claude/
+
+# Test output files
+test_*.py
+!test_*.py.example
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
